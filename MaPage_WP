@@ -13,8 +13,7 @@
     <h2>Exercice 1, partie 2 : Premières commandes Git</h2>
     </h2>
 
-    <p>Dans cette partie, vous allez cloner un dépot Git, créer une branche et déposer cette brache sur le dépot
-        distant. Au prochain cours nous allons voir la théorie sur comment travailler avec les branches.</p>
+    <p>William Peck</p>
     <ul>
         <li>Clonez le dépôt git https://dfcgit.cegep-ste-foy.qc.ca/a22_420_w44_sf_4394/Exercice1.git à l'aide de VSCode.
         </li>
